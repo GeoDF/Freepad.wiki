@@ -1,4 +1,4 @@
-# Welcome to the Freepad wiki!
+# Welcome to the Freepad wiki !
 
 Freepad is a free editor for Akai LPD8 MIDI pads controller. It read and send programs to the LPD8, give a visual feedback, and optionally show MIDI messages.
 
