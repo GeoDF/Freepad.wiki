@@ -1,1 +1,1 @@
-Freepad
+<p align=center>Freepad<p>
