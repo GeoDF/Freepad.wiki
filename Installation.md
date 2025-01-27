@@ -22,9 +22,4 @@ pip install mido
 pip install rtmidi
 ```
 
-# Notes
-Freepad was not yet tested on Mac OS, but it should run as well. If you tested it on Mac OS, please send us a screenshot, and it will replace this sentence.
-
-Under Window, version 0.9.0 looks kike that : 
-![freepad_sous_windaube_01](https://github.com/user-attachments/assets/c7b5d1df-47fb-4e54-a610-bb26d7f6dbcf)
 
