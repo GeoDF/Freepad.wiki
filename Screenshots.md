@@ -7,4 +7,4 @@
 
 
 # **Window 11**
-![freepad_0 9 5_windaube_01](https://github.com/user-attachments/assets/0d46fcb8-cc15-4332-96a5-ebc79cc9155e)
+![freepad_0 9 6_windaube_01](https://github.com/user-attachments/assets/c90663f1-5fd0-4af8-a58e-1a9942a41bf7)
