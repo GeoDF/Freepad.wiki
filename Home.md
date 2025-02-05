@@ -1,6 +1,6 @@
 # Welcome to the Freepad wiki !
 
-Freepad is a free editor for Akai LPD8 MIDI pads controller. It read and send programs to the LPD8, give a visual feedback, and optionally show MIDI messages.
+Freepad is a [virtual MIDI controller](wiki/FAQ) and an editor for [Akai LPD8 MIDI](https://www.akaipro.com/lpd8) midi controller. It read and send programs to the LPD8, give a visual feedback, and optionally show MIDI messages.
 
 ![freepad_01](https://github.com/user-attachments/assets/df8646e9-62e4-4175-bfdc-429f787913c3)
 
@@ -20,6 +20,7 @@ Features:
 - Display instrument names corresponding to notes in drum kits.
 - switch automatically between the virtual pad mode and the editor mode when you plug/unplug your LPD8.
 
-Freepad is written with PyQT. Source code is published here. Releases will come later.
+Freepad is written with [PyQT](https://doc.qt.io/qtforpython-6/). QT6 and QT5 are supported.
+Source code is published [here](../../). Releases will come later.
 
 
