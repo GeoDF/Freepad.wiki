@@ -29,6 +29,16 @@ Type:
 python -m pad
 ```
 
+# Command line options
+```
+[-h] [-d] [model]
 
+  model        "LPD8 MK2", "LPD8", "VP9", "VP16", "MPD218"
+
+options:
+  -h, --help   show help message and exit
+  -d, --debug  debug mode
+
+```
 
 
