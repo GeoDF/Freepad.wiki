@@ -10,7 +10,7 @@
 
 
 # **MacOS 15**
-![freepad_0 9 6_macos15](https://github.com/user-attachments/assets/cd37d753-79ff-4e0a-a3e1-1b06a6796a7e)
+![freepad_0 9 8_macos15](https://github.com/user-attachments/assets/0d438f18-59a1-4f14-9f14-84e3209e9378)
 
 
 # **Window 11**
