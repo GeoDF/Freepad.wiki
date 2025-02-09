@@ -1,4 +1,4 @@
-# From packages
+# From releases
 For Linux, MacOS, or Windows:
 1. Download the [latest release](../releases) for your operating system.
 2. Uncompress the file.
