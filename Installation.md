@@ -7,7 +7,7 @@ For Linux, MacOS, or Windows:
 Click on **Freepad**.
 
 # From source
-Download the source code from [here](../) (latest) or from the [latest release](../relesaes).
+Download the source code from [here](../) _(latest)_ or from the [latest release](../relesaes) _(stable)_.
 
 ## Requirements
 You can install all the dependencies with one command in your downloaded Freepad directory:
