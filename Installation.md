@@ -1,13 +1,13 @@
 # From packages
 For Linux, MacOS, or Windows:
-1. Download the [latest release](../relesaes) for your operating system.
+1. Download the [latest release](../releases) for your operating system.
 2. Uncompress the file.
 
 ### Run
 Click on **Freepad**.
 
 # From source
-Download the source code from [here](../) _(latest)_ or from the [latest release](../relesaes) _(stable)_.
+Download the source code from [here](../) _(latest)_ or from the [latest release](../releases) _(stable)_.
 
 ## Requirements
 You can install all the dependencies with one command in your downloaded Freepad directory:
