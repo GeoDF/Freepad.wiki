@@ -21,6 +21,6 @@ Features:
 - switch automatically between the virtual pad mode and the editor mode when you plug/unplug your LPD8.
 
 Freepad is written with [PyQT](https://doc.qt.io/qtforpython-6/). QT6 and QT5 are supported.
-Source code is published [here](../). Releases will come later.
+
 
 
