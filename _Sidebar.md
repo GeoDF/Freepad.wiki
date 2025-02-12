@@ -1,4 +1,4 @@
-<details><summary>[[Install & run]]</summary>
+<h2><details><summary>[[Install & run]]</summary>
 
 - [From releases](Install-&-run#from-releases)
 - [From source](Install-&-run#from-source)
@@ -13,3 +13,4 @@
 
 </details>
 - [[FAQ]]
+</h2>
