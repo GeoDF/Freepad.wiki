@@ -21,7 +21,7 @@ Alternatively, you can install these dependencies manually:
 pip install PyQT6
 pip install qtpy
 pip install mido
-pip install rtmidi
+pip install python-rtmidi
 ```
 You can replace PyQT6 by PyQT5. Freepad was tested with Python 3.11 and 3.12, under Linux, Window, and MacOS.
 
