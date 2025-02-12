@@ -1,5 +1,3 @@
-# Frequently asked questions
-
 ## What virtual pads are ?
 Virtual pads are virtual devices controlled by your keyboard keys and your mouse. A virtual pad send midi messages to your synthesizers as a real device do.
 
