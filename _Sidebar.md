@@ -1,16 +1,16 @@
-<details><summary>[[Home]]
-</summary>
-</details>
-<details><summary>[[Install & run]]</summary>
+<h3><details><summary>[[Install & run]]</summary>
 
-- [release](Install%20&amp;%20run#user-content-from-releases)
-- [source](Install%20&amp;%20run#user-content-from-source)
-- [command line options](Install%20&amp;%20run#user-content-command-line-options)
+- [From releases](Install-&-run#from-releases)
+- [From source](Install-&-run#from-source)
+- [Command line options](Install-&-run#command-line-options)
 
 </details>
 <details><summary>[[Screenshots]]</summary>
-</details>
-<details><summary>[[FAQ]]</summary>
 
-   - [What virtual pads are ?](faq#user-content-what-virtual-pads-are-)
+- [**Linux**](Screenshots#linux)
+- [**MacOS 15**](Screenshots#macos-15)
+- [**Window 11**](Screenshots#window-11)
+
 </details>
+- [[FAQ]]
+</h3>
