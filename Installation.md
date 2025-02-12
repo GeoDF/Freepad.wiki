@@ -9,17 +9,24 @@
 (to come)
 
 # From source
+Download the source code from [here](../).
+
 ## Requirements
-Freepad was tested with Python 3.11 and 3.12, under Linux, Window, and MacOS. It requires some Python libraries. You can install its with pip: 
+You can install all the dependencies with one command in your downloaded Freepad directory:
+```
+pip install -r requirements.txt
+```
+Alternatively, you can install these dependencies manually:
 ```
 pip install PyQT6
 pip install qtpy
 pip install mido
 pip install rtmidi
 ```
+You can replace PyQT6 by PyQT5. Freepad was tested with Python 3.11 and 3.12, under Linux, Window, and MacOS.
 
-## Installation
-Then, download the source code from [here](../), go to the Freepad directory, and type:
+## Run
+Then, type:
 ```
 python -m pad
 ```
