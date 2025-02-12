@@ -14,7 +14,7 @@ Simply download the source code, go to the Freepad directory, and type
 python -m pad
 ```
 
-Freepad was tested with Python 3.11 and 3.12, under Linux and Window. It requires some Python libraries. You can install its with pip: 
+Freepad was tested with Python 3.11 and 3.12, under Linux, Window, and MacOS. It requires some Python libraries. You can install its with pip: 
 ```
 pip install PyQT6
 pip install qtpy
