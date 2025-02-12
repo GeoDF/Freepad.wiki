@@ -1,12 +1,10 @@
 # From packages
-## Linux
-(to come)
+## Linux, MacOS, or Windows
+1. Download the [latest release](../relesaes) for your operating system.
+2. Uncompress the file.
 
-## Mac OS
-(to come)
-
-## Window
-(to come)
+### Run
+Then, click on **Freepad**.
 
 # From source
 Download the source code from [here](../).
@@ -25,7 +23,7 @@ pip install python-rtmidi
 ```
 You can replace PyQT6 by PyQT5. Freepad was tested with Python 3.11 and 3.12, under Linux, Window, and MacOS.
 
-## Run
+### Run
 Then, type:
 ```
 python -m pad
