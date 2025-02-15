@@ -1,5 +1,5 @@
 <h3>
-<details><summary>[[Install & run]]</summary>
+<details open><summary>[[Install-&-run]]</summary>
 
 - [From releases](Install-&-run#from-releases)
 - [From source](Install-&-run#from-source)
@@ -13,5 +13,9 @@
 - [**Window 11**](Screenshots#window-11)
 
 </details>
-- [[FAQ]]
+<details open><summary>[[FAQ]]</summary>
+
+
+
+</details>
 </h3>
